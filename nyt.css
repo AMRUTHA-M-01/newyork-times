@@ -1,0 +1,260 @@
+.grid-container{
+    display: grid;
+}
+
+/*head section*/
+.header{
+    display: grid;
+    padding: 0 3%;
+    font-family: nyt-franklin, helvetica, arial, sans-serif;
+
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head ul{
+    display: flex;
+    text-transform: uppercase;
+    gap: 10px;
+}
+
+li{
+    list-style: none;
+    
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+
+.btn button{
+    background-color: rgb(86, 123, 149);
+    color: rgb(255, 255, 255);
+    border: 1px solid rgb(50, 104, 145);
+    border-radius: 3px;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 5px 10px;
+}
+
+.head2{
+    display: flex;
+    gap: 200px;
+    
+}
+
+.nyt{
+    font-family: -apple-system-body;
+}
+
+.head3{
+    display: flex;
+    justify-content: center;
+}
+.head3 ul{
+    display: flex;
+    gap: 40px;
+}
+
+.list-head{
+    padding-left: 160px;
+}
+.border{
+    border-bottom-style: double;
+    margin: 0 3%;
+}
+
+
+/*Main section*/
+
+.main{
+    display: flex;
+    
+}
+
+.item1{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 10px;
+    font-weight:20px ;
+}
+
+.item2{
+    display: flex;
+    
+}
+.left{
+    display: grid;
+    max-width: 250px;
+    text-align: left;
+    margin-left: 3%;
+    padding-bottom: 40px;
+}
+.left-main{
+    border-right: 1px solid rgb(216, 213, 213);
+}
+.video{
+    margin: 20px;
+}
+
+.single-border{
+    border-bottom:1px solid gray ;
+    margin-top: 0px;
+}
+
+.top-border{
+    border-top: 1px solid black;
+}
+
+.right-border{
+    border-right: 1px solid gray;
+}
+.item3{
+    display: flex;
+}
+ .image2 img{
+    padding: 20px;
+
+ }
+ .right{
+    max-width: 150px;
+    margin-left: 10px;
+ }
+ .itm1{
+    display: grid;
+    text-align: left;
+    padding: 1px; 
+    margin-top: 39px;
+ }
+ .left-main{
+    padding: 20px;
+ }
+
+ /*main right section*/
+ .itm2{
+    display: flex;
+    gap: 10px;
+ }
+.sub1{
+    display: grid;
+    border-right: 1px solid rgb(199, 194, 194);
+    padding-right: 10px;
+}
+.sub2{
+    display: grid;
+}
+
+.itm3{
+    display: grid;
+}
+.border1{
+    border-top: 1px solid rgb(192, 188, 188);
+    margin: 20px 0;
+}
+.item4{
+    display: flex;
+}
+.sub{
+    display: grid;
+    max-width: 250px;
+    text-align: left;
+    margin-left: 3%;
+    padding-bottom: 40px;
+    margin-right: 20px;
+}
+.sub p{
+    border-bottom: 1px solid black;
+    padding-bottom: 20px;
+}
+.item4 img{
+    padding-right: 20px;
+    
+}
+.itm4{
+    display: flex;
+    border-bottom: 1px solid black;
+    padding-right: 0px;
+    margin: 20px;
+}
+.itm4 img{
+    margin-left: 10px;
+}
+.last1{
+    display: flex;
+    margin: 0 3%;
+    
+}
+.last1 div{
+    width: 33%;
+    padding: 10px;
+}
+.last1 p{
+    text-align: left;
+}
+.border-last{
+    border-top: 1px solid black;
+    margin: 30px 3%;
+    
+}
+
+
+.footer1 li{
+    padding: 5px;
+}
+.border1{
+    border-bottom-style: double;
+    margin: 0 3%;
+    border-color: rgb(196, 194, 194);
+}
+.footer1 div{
+    display: inline-flex;
+    
+}
+.footer1 ul{
+    display: inline;
+}
+
+.footer1{
+    padding-top: 30px;
+    padding-right: 60px;
+}
+.footer-sub{
+    display: flex;
+    font-family: nyt-franklin, helvetica, arial, sans-serif;
+}
+
+.list2 ul{
+    display: grid;
+    gap: 10px;
+}
+.list2{
+   margin: 20px 0px;
+   border-left: 1px solid rgb(199, 196, 196);
+   padding-left: 0px;
+}
+footer ul{
+    display: flex;
+    font-size: 10px;
+    color: rgb(109, 108, 108);
+    justify-content: space-between;
+    border-top: 1px solid rgb(204, 203, 203);
+    margin: 0 3%;
+    padding: 20px;
+    padding-bottom: 40px;
+    font-family: nyt-franklin, helvetica, arial, sans-serif;
+}
